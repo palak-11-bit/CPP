@@ -10,7 +10,7 @@ int function(vector<int>& arr, int low, int high)
 
     while (j < high)
     {
-        if (arr[j] < pivot)
+        if (arr[j] < pivot) 
         {
             swap(arr[i], arr[j]);
             i++;
@@ -35,7 +35,7 @@ int main()
     vector<int> arr = {5, 3, 8, 2, 1};
 
     sortArray(arr, 0, arr.size() - 1);
-
+    cout << "SORTED ARRAY: ";
     for (int x : arr)
         cout << x << " ";
 
